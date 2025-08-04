@@ -1,0 +1,1572 @@
+{
+    "brand": "AC",
+    "models": [
+        {
+            "model": "Ace\n1956 - 2000",
+            "url": "https://www.auto-data.net/en/ac-ace-model-1",
+            "generations": [
+                {
+                    "name": "AC Ace",
+                    "url": "https://www.auto-data.net/en/ac-ace-generation-1"
+                },
+                {
+                    "name": "AC Ace Bristol",
+                    "url": "https://www.auto-data.net/en/ac-ace-bristol-generation-8637"
+                }
+            ],
+            "generations_details": [
+                {
+                    "generation": "AC Ace",
+                    "url": "https://www.auto-data.net/en/ac-ace-generation-1",
+                    "variants": [
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.9 i V8 (260 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Ace Cabriolet 1994 4.9 i V8 (260 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1994 AC 4.9 i V8 (260 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Maximum speed": "225 km/h139.81 mph",
+                                "Weight-to-power ratio": "5.5 kg/Hp, 180.6 Hp/tonne",
+                                "Weight-to-torque ratio": "3.3 kg/Nm, 301.4 Nm/tonne",
+                                "Power": "260 Hp @ 5250 rpm.",
+                                "Power per litre": "52.6 Hp/l",
+                                "Torque": "434 Nm @ 3250 rpm.320.1 lb.-ft. @ 3250 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "What is the fuel economy, AC Ace 4.9 i V8 (260 Hp)?": "8.6  l/100 km27.35 US mpg32.85 UK mpg11.63 km/l",
+                                "How fast is the car, 1994 Ace 4.9 i V8 (260 Hp)?": "225 km/h | 139.81 mph",
+                                "How much power, AC Ace Cabriolet 1994 4.9 i V8 (260 Hp)?": "260  Hp, 434  Nm320.1 lb.-ft.",
+                                "What is the drivetrain, AC Ace Cabriolet 1994 4.9 i V8 (260 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1994 AC Ace 4.9 i V8 (260 Hp)?": "1440  kg3174.66 lbs.",
+                                "How many gears, What type is the gearbox, 1994 AC Ace 4.9 i V8 (260 Hp)?": "4, automatic transmission",
+                                "Maximum Speed": "225  km/h | 139.81 mphFuel consumption: 8.6  l/100 km | 27 US mpg | 33 UK mpg | 12 km/lEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1440 kg3174.66 lbs.",
+                                "Trunk (boot) space - minimum": "185 l6.53 cu. ft.",
+                                "Trunk (boot) space - maximum": "300 l10.59 cu. ft.",
+                                "Fuel tank capacity": "80 l21.13 US gal | 17.6 UK gal",
+                                "Length": "4420 mm174.02 in.",
+                                "Width": "1870 mm73.62 in.",
+                                "Height": "1300 mm51.18 in.",
+                                "Wheelbase": "2472 mm97.32 in.",
+                                "How much trunk (boot) space, 1994 AC Ace Cabriolet?": "185 - 300  l6.53 - 10.59 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - combined": "8.6 l/100 km27.35 US mpg32.85 UK mpg11.63 km/l",
+                                "Fuel Type": "Petrol (Gasoline)",
+                                "Combined Consumption": "8.6  l/100 km | 27 US mpg | 33 UK mpg | 12 km/lEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "4 gears, automatic transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/50 ZR16; 235/50 ZR16"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Ace",
+                                "Generation": "Ace",
+                                "Start of production": "1994 year",
+                                "End of production": "1996 year",
+                                "Body type": "Cabriolet",
+                                "Doors": "2",
+                                "Front track": "1590 mm62.6 in.",
+                                "Rear (Back) track": "1570 mm61.81 in.",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Ace?": "Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1994 AC Ace Cabriolet?": "4420  mm174.02 in.",
+                                "How wide is the vehicle, 1994 AC Ace Cabriolet?": "1870  mm73.62 in.",
+                                "Key specs": "AC Ace 4.9 i V8 (260 Hp)/Cabriolet 1994 - 1996/What is the body type, AC Ace?Cabriolet, 2 Doors, 2 SeatsWhat is the fuel economy, AC Ace 4.9 i V8 (260 Hp)?8.6  l/100 km27.35 US mpg32.85 UK mpg11.63 km/lHow fast is the car, 1994 Ace 4.9 i V8 (260 Hp)?225 km/h | 139.81 mphHow much power, AC Ace Cabriolet 1994 4.9 i V8 (260 Hp)?260  Hp, 434  Nm320.1 lb.-ft.What is the engine size, AC Ace Cabriolet 1994 4.9 i V8 (260 Hp)?4.9 l4942  cm3301.58 cu. in.How many cylinders, 1994 AC 4.9 i V8 (260 Hp)?8, V-engineWhat is the drivetrain, AC Ace Cabriolet 1994 4.9 i V8 (260 Hp)?Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.How long is this vehicle, 1994 AC Ace Cabriolet?4420  mm174.02 in.How wide is the vehicle, 1994 AC Ace Cabriolet?1870  mm73.62 in.What is the curb weight, 1994 AC Ace 4.9 i V8 (260 Hp)?1440  kg3174.66 lbs.How much trunk (boot) space, 1994 AC Ace Cabriolet?185 - 300  l6.53 - 10.59 cu. ft.How many gears, What type is the gearbox, 1994 AC Ace 4.9 i V8 (260 Hp)?4, automatic transmissionACACAceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)AcuraAlfa RomeoAlpinaAston MartinAudiBentleyBMWBugattiBYDCadillacChevroletChryslerCitroenCupraDaciaDaewooDaihatsuDodgeDSFerrariFiatFordGenesisGMCGreat WallHavalHondaHongqiHummerHyundaiInfinitiJaguarJeepKiaKoenigseggLadaLamborghiniLanciaLand RoverLexusLotusMaseratiMazdaMcLarenMercedes-BenzMGMiniMitsubishiNIONissanOpelPaganiPeugeotPorscheRAMRenaultRolls-RoyceRoverSaabSeatSkodaSmartSubaruSuzukiTeslaToyotaVauxhallVolkswagenVolvoAll brands"
+                            },
+                            "variant_name": "4.9 i V8 (260 Hp)1994 - 1996",
+                            "url": "https://www.auto-data.net/en/ac-ace-4.9-i-v8-260hp-5"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.6 i V8 32V (326 Hp)",
+                                "Engine displacement": "4601 cm3280.77 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "90.2 mm3.55 in.",
+                                "Piston Stroke": "90 mm3.54 in.",
+                                "Compression ratio": "9.85:1",
+                                "Number of valves per cylinder": "4",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "Valvetrain": "DOHC",
+                                "What is the engine size, AC Ace Cabriolet 1997 4.6 i V8 32V (326 Hp)?": "4.6 l4601  cm3280.77 cu. in.",
+                                "How many cylinders, 1997 AC 4.6 i V8 32V (326 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.6 l | 4601  cm3| 280.77 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.7 sec",
+                                "Acceleration 0 - 62 mph": "5.7 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "5.4 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "4.6 kg/Hp, 215.9 Hp/tonne",
+                                "Weight-to-torque ratio": "3.5 kg/Nm, 282.8 Nm/tonne",
+                                "Power": "326 Hp @ 5800 rpm.",
+                                "Power per litre": "70.9 Hp/l",
+                                "Torque": "427 Nm @ 4600 rpm.314.94 lb.-ft. @ 4600 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1997 Ace 4.6 i V8 32V (326 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 5.7  sec0-60 mph: 5.4 sec",
+                                "How much power, AC Ace Cabriolet 1997 4.6 i V8 32V (326 Hp)?": "326  Hp, 427  Nm314.94 lb.-ft.",
+                                "What is the drivetrain, AC Ace Cabriolet 1997 4.6 i V8 32V (326 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1997 AC Ace 4.6 i V8 32V (326 Hp)?": "1510  kg3328.98 lbs.",
+                                "How many gears, What type is the gearbox, 1997 AC Ace 4.6 i V8 32V (326 Hp)?": "5, manual transmission",
+                                "0-60 mph": "5.4 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 5.7  sec, 0-60 mph: 5.4 secEngine displacement: 4.6 l | 4601  cm3| 280.77 cu. in.",
+                                "0-100 km/h": "5.7  sec, 0-60 mph: 5.4 secEngine displacement: 4.6 l | 4601  cm3| 280.77 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1510 kg3328.98 lbs.",
+                                "Trunk (boot) space - minimum": "185 l6.53 cu. ft.",
+                                "Trunk (boot) space - maximum": "300 l10.59 cu. ft.",
+                                "Fuel tank capacity": "90 l23.78 US gal | 19.8 UK gal",
+                                "Length": "4420 mm174.02 in.",
+                                "Width": "1870 mm73.62 in.",
+                                "Height": "1300 mm51.18 in.",
+                                "Wheelbase": "2470 mm97.24 in.",
+                                "How much trunk (boot) space, 1997 AC Ace Cabriolet?": "185 - 300  l6.53 - 10.59 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "15.1 l/100 km15.58 US mpg18.71 UK mpg6.62 km/l",
+                                "Fuel consumption (economy) - extra urban": "10.5 l/100 km22.4 US mpg26.9 UK mpg9.52 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "235/45 ZR17"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Ace",
+                                "Generation": "Ace",
+                                "Start of production": "1997 year",
+                                "End of production": "2000 year",
+                                "Body type": "Cabriolet",
+                                "Doors": "2",
+                                "Front track": "1590 mm62.6 in.",
+                                "Rear (Back) track": "1570 mm61.81 in.",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Ace?": "Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1997 AC Ace Cabriolet?": "4420  mm174.02 in.",
+                                "How wide is the vehicle, 1997 AC Ace Cabriolet?": "1870  mm73.62 in."
+                            },
+                            "variant_name": "4.6 i V8 32V (326 Hp)1997 - 2000",
+                            "url": "https://www.auto-data.net/en/ac-ace-4.6-i-v8-32v-326hp-4"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "3.5 i V8 32V Turbo (354 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "3506 cm3213.95 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "83 mm3.27 in.",
+                                "Piston Stroke": "81 mm3.19 in.",
+                                "Compression ratio": "8:1",
+                                "Number of valves per cylinder": "4",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Turbocharger",
+                                "Valvetrain": "OHC",
+                                "How fast is the car, 1999 Ace 3.5 i V8 32V Turbo (354 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 5.5  sec0-60 mph: 5.2 sec",
+                                "How much power, AC Ace Cabriolet 1999 3.5 i V8 32V Turbo (354 Hp)?": "354  Hp, 407  Nm300.19 lb.-ft.",
+                                "What is the engine size, AC Ace Cabriolet 1999 3.5 i V8 32V Turbo (354 Hp)?": "3.5 l3506  cm3213.95 cu. in.",
+                                "How many cylinders, 1999 AC 3.5 i V8 32V Turbo (354 Hp)?": "8, V-engine",
+                                "What is the drivetrain, AC Ace Cabriolet 1999 3.5 i V8 32V Turbo (354 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1999 AC Ace 3.5 i V8 32V Turbo (354 Hp)?": "1510  kg3328.98 lbs.",
+                                "How many gears, What type is the gearbox, 1999 AC Ace 3.5 i V8 32V Turbo (354 Hp)?": "6, manual transmission",
+                                "Engine Displacement": "3.5 l | 3506  cm3| 213.95 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.5 sec",
+                                "Acceleration 0 - 62 mph": "5.5 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "5.2 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "4.3 kg/Hp, 234.4 Hp/tonne",
+                                "Weight-to-torque ratio": "3.7 kg/Nm, 269.5 Nm/tonne",
+                                "Power": "354 Hp @ 6500 rpm.",
+                                "Power per litre": "101 Hp/l",
+                                "Torque": "407 Nm @ 4000 rpm.300.19 lb.-ft. @ 4000 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "0-60 mph": "5.2 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 5.5  sec, 0-60 mph: 5.2 secEngine displacement: 3.5 l | 3506  cm3| 213.95 cu. in.",
+                                "0-100 km/h": "5.5  sec, 0-60 mph: 5.2 secEngine displacement: 3.5 l | 3506  cm3| 213.95 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1510 kg3328.98 lbs.",
+                                "Trunk (boot) space - minimum": "185 l6.53 cu. ft.",
+                                "Trunk (boot) space - maximum": "300 l10.59 cu. ft.",
+                                "Fuel tank capacity": "90 l23.78 US gal | 19.8 UK gal",
+                                "Length": "4420 mm174.02 in.",
+                                "Width": "1870 mm73.62 in.",
+                                "Height": "1300 mm51.18 in.",
+                                "Wheelbase": "2470 mm97.24 in.",
+                                "How much trunk (boot) space, 1999 AC Ace Cabriolet?": "185 - 300  l6.53 - 10.59 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "20 l/100 km11.76 US mpg14.12 UK mpg5 km/l",
+                                "Fuel consumption (economy) - extra urban": "9 l/100 km26.13 US mpg31.39 UK mpg11.11 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "6 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "245/40 ZR18; 255/45 ZR18"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Ace",
+                                "Generation": "Ace",
+                                "Start of production": "1999 year",
+                                "End of production": "2000 year",
+                                "Body type": "Cabriolet",
+                                "Doors": "2",
+                                "Front track": "1590 mm62.6 in.",
+                                "Rear (Back) track": "1570 mm61.81 in.",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Ace?": "Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1999 AC Ace Cabriolet?": "4420  mm174.02 in.",
+                                "How wide is the vehicle, 1999 AC Ace Cabriolet?": "1870  mm73.62 in."
+                            },
+                            "variant_name": "3.5 i V8 32V Turbo (354 Hp)1999 - 2000",
+                            "url": "https://www.auto-data.net/en/ac-ace-3.5-i-v8-32v-turbo-354hp-3"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "3.0 i V6 223 (223 Hp)",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "Home>>Autocatalog>>AC>>Ace>>Ace>>3.0 i V6 223 (223 Hp)AutocatalogLoginRegisterCar Specs APIEnglish \u25bc\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438\u0420\u0443\u0441\u0441\u043a\u0438\u0439DeutschItalianoFran\u00e7aisEspa\u00f1ol\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03acT\u00fcrk\u00e7eRom\u00e2n\u0103SuomiSvenskaNorskPolskiSpecs of AC Ace 3.0 i V6 223 (223 Hp) /1992, 1993, 1994, 1995, 1996/ACAC AceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)Key specs": "AC Ace 3.0 i V6 223 (223 Hp)/Cabriolet 1992 - 1996/What is the body type, AC Ace?CabrioletHow much power, AC Ace Cabriolet 1992 3.0 i V6 223 (223 Hp)?223  HpWhat is the drivetrain, AC Ace Cabriolet 1992 3.0 i V6 223 (223 Hp)?Internal Combustion engine.ACACAceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)AcuraAlfa RomeoAlpinaAston MartinAudiBentleyBMWBugattiBYDCadillacChevroletChryslerCitroenCupraDaciaDaewooDaihatsuDodgeDSFerrariFiatFordGenesisGMCGreat WallHavalHondaHongqiHummerHyundaiInfinitiJaguarJeepKiaKoenigseggLadaLamborghiniLanciaLand RoverLexusLotusMaseratiMazdaMcLarenMercedes-BenzMGMiniMitsubishiNIONissanOpelPaganiPeugeotPorscheRAMRenaultRolls-RoyceRoverSaabSeatSkodaSmartSubaruSuzukiTeslaToyotaVauxhallVolkswagenVolvoAll brandsCompareAC Ace 3.0 i V6 223 (223 Hp) - Full specificationsGeneral informationBrandACModelAceGenerationAceModification (Engine)3.0 i V6 223 (223 Hp)Start of production1992 yearEnd of production1996 yearPowertrain ArchitectureInternal Combustion engineBody typeCabrioletPerformance specsFuel TypePetrol (Gasoline)Engine specsPower223 HpEngine aspirationNaturally aspirated engine"
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Power": "223 Hp",
+                                "How much power, AC Ace Cabriolet 1992 3.0 i V6 223 (223 Hp)?": "223  Hp",
+                                "What is the drivetrain, AC Ace Cabriolet 1992 3.0 i V6 223 (223 Hp)?": "Internal Combustion engine."
+                            },
+                            "dimensions": {},
+                            "fuel_consumption": {
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {},
+                            "drivetrain": {},
+                            "suspension": {},
+                            "brakes": {},
+                            "wheels_tires": {},
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {},
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Ace",
+                                "Generation": "Ace",
+                                "Start of production": "1992 year",
+                                "End of production": "1996 year",
+                                "Body type": "Cabriolet",
+                                "What is the body type, AC Ace?": "Cabriolet",
+                                "Key specs": "AC Ace 3.0 i V6 223 (223 Hp)/Cabriolet 1992 - 1996/What is the body type, AC Ace?CabrioletHow much power, AC Ace Cabriolet 1992 3.0 i V6 223 (223 Hp)?223  HpWhat is the drivetrain, AC Ace Cabriolet 1992 3.0 i V6 223 (223 Hp)?Internal Combustion engine.ACACAceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)AcuraAlfa RomeoAlpinaAston MartinAudiBentleyBMWBugattiBYDCadillacChevroletChryslerCitroenCupraDaciaDaewooDaihatsuDodgeDSFerrariFiatFordGenesisGMCGreat WallHavalHondaHongqiHummerHyundaiInfinitiJaguarJeepKiaKoenigseggLadaLamborghiniLanciaLand RoverLexusLotusMaseratiMazdaMcLarenMercedes-BenzMGMiniMitsubishiNIONissanOpelPaganiPeugeotPorscheRAMRenaultRolls-RoyceRoverSaabSeatSkodaSmartSubaruSuzukiTeslaToyotaVauxhallVolkswagenVolvoAll brands"
+                            },
+                            "variant_name": "3.0 i V6 223 (223 Hp)1992 - 1996",
+                            "url": "https://www.auto-data.net/en/ac-ace-3.0-i-v6-223-223hp-2"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "2.9 i V6 24V (195 Hp)",
+                                "Number of cylinders": "6",
+                                "Engine configuration": "V-engine",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "How many cylinders, 1992 AC 2.9 i V6 24V (195 Hp)?": "6, V-engine",
+                                "Home>>Autocatalog>>AC>>Ace>>Ace>>2.9 i V6 24V (195 Hp)AutocatalogLoginRegisterCar Specs APIEnglish \u25bc\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438\u0420\u0443\u0441\u0441\u043a\u0438\u0439DeutschItalianoFran\u00e7aisEspa\u00f1ol\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03acT\u00fcrk\u00e7eRom\u00e2n\u0103SuomiSvenskaNorskPolskiSpecs of AC Ace 2.9 i V6 24V (195 Hp) /1992, 1993, 1994, 1995, 1996/ACAC AceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)Key specs": "AC Ace 2.9 i V6 24V (195 Hp)/Cabriolet 1992 - 1996/What is the body type, AC Ace?Cabriolet, 2 Doors, 2 SeatsHow much power, AC Ace Cabriolet 1992 2.9 i V6 24V (195 Hp)?195  HpHow many cylinders, 1992 AC 2.9 i V6 24V (195 Hp)?6, V-engineWhat is the drivetrain, AC Ace Cabriolet 1992 2.9 i V6 24V (195 Hp)?Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.How many gears, What type is the gearbox, 1992 AC Ace 2.9 i V6 24V (195 Hp)?5, manual transmissionACACAceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)AcuraAlfa RomeoAlpinaAston MartinAudiBentleyBMWBugattiBYDCadillacChevroletChryslerCitroenCupraDaciaDaewooDaihatsuDodgeDSFerrariFiatFordGenesisGMCGreat WallHavalHondaHongqiHummerHyundaiInfinitiJaguarJeepKiaKoenigseggLadaLamborghiniLanciaLand RoverLexusLotusMaseratiMazdaMcLarenMercedes-BenzMGMiniMitsubishiNIONissanOpelPaganiPeugeotPorscheRAMRenaultRolls-RoyceRoverSaabSeatSkodaSmartSubaruSuzukiTeslaToyotaVauxhallVolkswagenVolvoAll brandsCompareAC Ace 2.9 i V6 24V (195 Hp) - Full specificationsGeneral informationBrandACModelAceGenerationAceModification (Engine)2.9 i V6 24V (195 Hp)Start of production1992 yearEnd of production1996 yearPowertrain ArchitectureInternal Combustion engineBody typeCabrioletSeats2Doors2Performance specsFuel TypePetrol (Gasoline)Engine specsPower195 HpNumber of cylinders6Engine configurationV-engineEngine aspirationNaturally aspirated engineDrivetrain, brakes and suspension specsDrivetrain ArchitectureThe Internal combustion engine (ICE) drives the rear wheels of the vehicle.Drive wheelRear wheel driveNumber of gears and type of gearbox5 gears, manual transmission"
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Power": "195 Hp",
+                                "How much power, AC Ace Cabriolet 1992 2.9 i V6 24V (195 Hp)?": "195  Hp",
+                                "What is the drivetrain, AC Ace Cabriolet 1992 2.9 i V6 24V (195 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "How many gears, What type is the gearbox, 1992 AC Ace 2.9 i V6 24V (195 Hp)?": "5, manual transmission"
+                            },
+                            "dimensions": {},
+                            "fuel_consumption": {
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {},
+                            "brakes": {},
+                            "wheels_tires": {},
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Ace",
+                                "Generation": "Ace",
+                                "Start of production": "1992 year",
+                                "End of production": "1996 year",
+                                "Body type": "Cabriolet",
+                                "Doors": "2",
+                                "What is the body type, AC Ace?": "Cabriolet, 2 Doors, 2 Seats",
+                                "Key specs": "AC Ace 2.9 i V6 24V (195 Hp)/Cabriolet 1992 - 1996/What is the body type, AC Ace?Cabriolet, 2 Doors, 2 SeatsHow much power, AC Ace Cabriolet 1992 2.9 i V6 24V (195 Hp)?195  HpHow many cylinders, 1992 AC 2.9 i V6 24V (195 Hp)?6, V-engineWhat is the drivetrain, AC Ace Cabriolet 1992 2.9 i V6 24V (195 Hp)?Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.How many gears, What type is the gearbox, 1992 AC Ace 2.9 i V6 24V (195 Hp)?5, manual transmissionACACAceAce4.9 i V8 (260 Hp)4.6 i V8 32V (326 Hp)3.5 i V8 32V Turbo (354 Hp)3.0 i V6 223 (223 Hp)2.9 i V6 24V (195 Hp)AcuraAlfa RomeoAlpinaAston MartinAudiBentleyBMWBugattiBYDCadillacChevroletChryslerCitroenCupraDaciaDaewooDaihatsuDodgeDSFerrariFiatFordGenesisGMCGreat WallHavalHondaHongqiHummerHyundaiInfinitiJaguarJeepKiaKoenigseggLadaLamborghiniLanciaLand RoverLexusLotusMaseratiMazdaMcLarenMercedes-BenzMGMiniMitsubishiNIONissanOpelPaganiPeugeotPorscheRAMRenaultRolls-RoyceRoverSaabSeatSkodaSmartSubaruSuzukiTeslaToyotaVauxhallVolkswagenVolvoAll brands"
+                            },
+                            "variant_name": "2.9 i V6 24V (195 Hp)1992 - 1996",
+                            "url": "https://www.auto-data.net/en/ac-ace-2.9-i-v6-24v-195hp-1"
+                        }
+                    ]
+                },
+                {
+                    "generation": "AC Ace Bristol",
+                    "url": "https://www.auto-data.net/en/ac-ace-bristol-generation-8637",
+                    "variants": [
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "2.0i (120 Hp)",
+                                "Maximum engine speed": "6000 rpm.",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine Model/Code": "100D2",
+                                "Engine displacement": "1971 cm3120.28 cu. in.",
+                                "Number of cylinders": "6",
+                                "Engine configuration": "Inline",
+                                "Cylinder Bore": "66 mm2.6 in.",
+                                "Piston Stroke": "96 mm3.78 in.",
+                                "Compression ratio": "8.5:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Carburettor",
+                                "Valvetrain": "OHV",
+                                "What is the engine size, AC Ace Roadster 1956 2.0i (120 Hp)?": "2.0 l1971  cm3120.28 cu. in.",
+                                "How many cylinders, 1956 AC 2.0i (120 Hp)?": "6, Inline",
+                                "Engine Displacement": "2.0 l | 1971  cm3| 120.28 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Maximum speed": "186 km/h115.58 mph",
+                                "Weight-to-power ratio": "6.8 kg/Hp, 147.2 Hp/tonne",
+                                "Weight-to-torque ratio": "4.9 kg/Nm, 202.5 Nm/tonne",
+                                "Power": "120 Hp @ 5750 rpm.",
+                                "Power per litre": "60.9 Hp/l",
+                                "Torque": "165 Nm @ 4500 rpm.121.7 lb.-ft. @ 4500 rpm.",
+                                "How fast is the car, 1956 Ace Bristol 2.0i (120 Hp)?": "186 km/h | 115.58 mph",
+                                "How much power, AC Ace Roadster 1956 2.0i (120 Hp)?": "120  Hp, 165  Nm121.7 lb.-ft.",
+                                "What is the drivetrain, AC Ace Bristol Roadster 1956 2.0i (120 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1956 AC Ace Bristol 2.0i (120 Hp)?": "815  kg1796.77 lbs.",
+                                "How many gears, What type is the gearbox, 1956 AC Ace Bristol 2.0i (120 Hp)?": "4, manual transmission",
+                                "Maximum Speed": "186  km/h | 115.58 mphEngine displacement: 2.0 l | 1971  cm3| 120.28 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "815 kg1796.77 lbs.",
+                                "Fuel tank capacity": "54 l14.27 US gal | 11.88 UK gal",
+                                "Length": "3780 mm148.82 in.",
+                                "Width": "1510 mm59.45 in.",
+                                "Height": "1220 mm48.03 in.",
+                                "Wheelbase": "2286 mm90 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "4 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Leaf spring",
+                                "Rear suspension": "Leaf spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Drum",
+                                "Rear brakes": "Drum"
+                            },
+                            "wheels_tires": {},
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Ace",
+                                "Generation": "Ace Bristol",
+                                "Start of production": "1956 year",
+                                "End of production": "1960 year",
+                                "Body type": "Roadster",
+                                "Doors": "2",
+                                "Front track": "1270 mm50 in.",
+                                "Rear (Back) track": "1270 mm50 in.",
+                                "Drag coefficient (Cd)": "0.55",
+                                "What is the body type, AC Ace Bristol?": "Roadster, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1956 AC Ace Roadster?": "3780  mm148.82 in.",
+                                "How wide is the vehicle, 1956 AC Ace Roadster?": "1510  mm59.45 in.",
+                                "Key specs": "AC Ace Bristol 2.0i (120 Hp)/Roadster 1956 - 1960/What is the body type, AC Ace Bristol?Roadster, 2 Doors, 2 SeatsHow fast is the car, 1956 Ace Bristol 2.0i (120 Hp)?186 km/h | 115.58 mphHow much power, AC Ace Roadster 1956 2.0i (120 Hp)?120  Hp, 165  Nm121.7 lb.-ft.What is the engine size, AC Ace Roadster 1956 2.0i (120 Hp)?2.0 l1971  cm3120.28 cu. in.How many cylinders, 1956 AC 2.0i (120 Hp)?6, InlineWhat is the drivetrain, AC Ace Bristol Roadster 1956 2.0i (120 Hp)?Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.How long is this vehicle, 1956 AC Ace Roadster?3780  mm148.82 in.How wide is the vehicle, 1956 AC Ace Roadster?1510  mm59.45 in.What is the curb weight, 1956 AC Ace Bristol 2.0i (120 Hp)?815  kg1796.77 lbs.How many gears, What type is the gearbox, 1956 AC Ace Bristol 2.0i (120 Hp)?4, manual transmissionACACAceAce Bristol2.0i (120 Hp)AcuraAlfa RomeoAlpinaAston MartinAudiBentleyBMWBugattiBYDCadillacChevroletChryslerCitroenCupraDaciaDaewooDaihatsuDodgeDSFerrariFiatFordGenesisGMCGreat WallHavalHondaHongqiHummerHyundaiInfinitiJaguarJeepKiaKoenigseggLadaLamborghiniLanciaLand RoverLexusLotusMaseratiMazdaMcLarenMercedes-BenzMGMiniMitsubishiNIONissanOpelPaganiPeugeotPorscheRAMRenaultRolls-RoyceRoverSaabSeatSkodaSmartSubaruSuzukiTeslaToyotaVauxhallVolkswagenVolvoAll brands"
+                            },
+                            "variant_name": "2.0i (120 Hp)1956 - 1960",
+                            "url": "https://www.auto-data.net/en/ac-ace-bristol-2.0i-120hp-45459"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model": "Aceca\n1998 - 2000",
+            "url": "https://www.auto-data.net/en/ac-aceca-model-2",
+            "generations": [
+                {
+                    "name": "AC Aceca III",
+                    "url": "https://www.auto-data.net/en/ac-aceca-iii-generation-2"
+                }
+            ],
+            "generations_details": [
+                {
+                    "generation": "AC Aceca III",
+                    "url": "https://www.auto-data.net/en/ac-aceca-iii-generation-2",
+                    "variants": [
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.6 i V8 32V (326 Hp)",
+                                "Engine displacement": "4601 cm3280.77 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "90.2 mm3.55 in.",
+                                "Piston Stroke": "90 mm3.54 in.",
+                                "Compression ratio": "9.85:1",
+                                "Number of valves per cylinder": "4",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "Valvetrain": "DOHC",
+                                "What is the engine size, AC Aceca Coupe 1998 4.6 i V8 32V (326 Hp)?": "4.6 l4601  cm3280.77 cu. in.",
+                                "How many cylinders, 1998 AC 4.6 i V8 32V (326 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.6 l | 4601  cm3| 280.77 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "6.1 sec",
+                                "Acceleration 0 - 62 mph": "6.1 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "5.8 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "5 kg/Hp, 201.9 Hp/tonne",
+                                "Weight-to-torque ratio": "3.8 kg/Nm, 264.4 Nm/tonne",
+                                "Power": "326 Hp @ 5800 rpm.",
+                                "Power per litre": "70.9 Hp/l",
+                                "Torque": "427 Nm @ 4600 rpm.314.94 lb.-ft. @ 4600 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1998 Aceca III 4.6 i V8 32V (326 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 6.1  sec0-60 mph: 5.8 sec",
+                                "How much power, AC Aceca Coupe 1998 4.6 i V8 32V (326 Hp)?": "326  Hp, 427  Nm314.94 lb.-ft.",
+                                "What is the drivetrain, AC Aceca III Coupe 1998 4.6 i V8 32V (326 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1998 AC Aceca III 4.6 i V8 32V (326 Hp)?": "1615  kg3560.47 lbs.",
+                                "How many gears, What type is the gearbox, 1998 AC Aceca III 4.6 i V8 32V (326 Hp)?": "5, manual transmission",
+                                "0-60 mph": "5.8 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 6.1  sec, 0-60 mph: 5.8 secEngine displacement: 4.6 l | 4601  cm3| 280.77 cu. in.",
+                                "0-100 km/h": "6.1  sec, 0-60 mph: 5.8 secEngine displacement: 4.6 l | 4601  cm3| 280.77 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1615 kg3560.47 lbs.",
+                                "Trunk (boot) space - minimum": "185 l6.53 cu. ft.",
+                                "Trunk (boot) space - maximum": "300 l10.59 cu. ft.",
+                                "Fuel tank capacity": "70 l18.49 US gal | 15.4 UK gal",
+                                "Length": "4660 mm183.46 in.",
+                                "Width": "1890 mm74.41 in.",
+                                "Height": "1340 mm52.76 in.",
+                                "Wheelbase": "2720 mm107.09 in.",
+                                "How much trunk (boot) space, 1998 AC Aceca Coupe?": "185 - 300  l6.53 - 10.59 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "15.1 l/100 km15.58 US mpg18.71 UK mpg6.62 km/l",
+                                "Fuel consumption (economy) - extra urban": "10.5 l/100 km22.4 US mpg26.9 UK mpg9.52 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "255/55 R18"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "4",
+                                "Steering type": "Steering rack and pinion"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Aceca",
+                                "Generation": "Aceca III",
+                                "Start of production": "1998 year",
+                                "End of production": "2000 year",
+                                "Body type": "Coupe",
+                                "Doors": "3",
+                                "Front track": "1590 mm62.6 in.",
+                                "Rear (Back) track": "1570 mm61.81 in.",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Aceca III?": "Coupe, 3 Doors, 4 Seats",
+                                "How long is this vehicle, 1998 AC Aceca Coupe?": "4660  mm183.46 in.",
+                                "How wide is the vehicle, 1998 AC Aceca Coupe?": "1890  mm74.41 in."
+                            },
+                            "variant_name": "4.6 i V8 32V (326 Hp)1998 - 2000",
+                            "url": "https://www.auto-data.net/en/ac-aceca-iii-4.6-i-v8-32v-326hp-7"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "3.5 i V8 32V Turbo (354 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "3506 cm3213.95 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "83 mm3.27 in.",
+                                "Piston Stroke": "81 mm3.19 in.",
+                                "Compression ratio": "8:1",
+                                "Number of valves per cylinder": "4",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Turbocharger",
+                                "Valvetrain": "OHC",
+                                "How fast is the car, 1998 Aceca III 3.5 i V8 32V Turbo (354 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 5.6  sec0-60 mph: 5.3 sec",
+                                "How much power, AC Aceca Coupe 1998 3.5 i V8 32V Turbo (354 Hp)?": "354  Hp, 407  Nm300.19 lb.-ft.",
+                                "What is the engine size, AC Aceca Coupe 1998 3.5 i V8 32V Turbo (354 Hp)?": "3.5 l3506  cm3213.95 cu. in.",
+                                "How many cylinders, 1998 AC 3.5 i V8 32V Turbo (354 Hp)?": "8, V-engine",
+                                "What is the drivetrain, AC Aceca III Coupe 1998 3.5 i V8 32V Turbo (354 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1998 AC Aceca III 3.5 i V8 32V Turbo (354 Hp)?": "1615  kg3560.47 lbs.",
+                                "How many gears, What type is the gearbox, 1998 AC Aceca III 3.5 i V8 32V Turbo (354 Hp)?": "6, manual transmission",
+                                "Engine Displacement": "3.5 l | 3506  cm3| 213.95 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.6 sec",
+                                "Acceleration 0 - 62 mph": "5.6 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "5.3 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "4.6 kg/Hp, 219.2 Hp/tonne",
+                                "Weight-to-torque ratio": "4 kg/Nm, 252 Nm/tonne",
+                                "Power": "354 Hp @ 6500 rpm.",
+                                "Power per litre": "101 Hp/l",
+                                "Torque": "407 Nm @ 4000 rpm.300.19 lb.-ft. @ 4000 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "0-60 mph": "5.3 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 5.6  sec, 0-60 mph: 5.3 secEngine displacement: 3.5 l | 3506  cm3| 213.95 cu. in.",
+                                "0-100 km/h": "5.6  sec, 0-60 mph: 5.3 secEngine displacement: 3.5 l | 3506  cm3| 213.95 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1615 kg3560.47 lbs.",
+                                "Trunk (boot) space - minimum": "500 l17.66 cu. ft.",
+                                "Fuel tank capacity": "90 l23.78 US gal | 19.8 UK gal",
+                                "Length": "4660 mm183.46 in.",
+                                "Width": "1890 mm74.41 in.",
+                                "Height": "1340 mm52.76 in.",
+                                "Wheelbase": "2720 mm107.09 in.",
+                                "How much trunk (boot) space, 1998 AC Aceca Coupe?": "500  l17.66 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "20 l/100 km11.76 US mpg14.12 UK mpg5 km/l",
+                                "Fuel consumption (economy) - extra urban": "9 l/100 km26.13 US mpg31.39 UK mpg11.11 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "6 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "255/45 R18"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "4",
+                                "Steering type": "Steering rack and pinion"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Aceca",
+                                "Generation": "Aceca III",
+                                "Start of production": "1998 year",
+                                "End of production": "2000 year",
+                                "Body type": "Coupe",
+                                "Doors": "3",
+                                "Front track": "1590 mm62.6 in.",
+                                "Rear (Back) track": "1570 mm61.81 in.",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Aceca III?": "Coupe, 3 Doors, 4 Seats",
+                                "How long is this vehicle, 1998 AC Aceca Coupe?": "4660  mm183.46 in.",
+                                "How wide is the vehicle, 1998 AC Aceca Coupe?": "1890  mm74.41 in."
+                            },
+                            "variant_name": "3.5 i V8 32V Turbo (354 Hp)1998 - 2000",
+                            "url": "https://www.auto-data.net/en/ac-aceca-iii-3.5-i-v8-32v-turbo-354hp-6"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model": "Cobra\n1990 - 2001",
+            "url": "https://www.auto-data.net/en/ac-cobra-model-3",
+            "generations": [
+                {
+                    "name": "AC Cobra (Mk IV)",
+                    "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-generation-3"
+                },
+                {
+                    "name": "AC Cobra (260)",
+                    "url": "https://www.auto-data.net/en/ac-cobra-260-generation-9919"
+                }
+            ],
+            "generations_details": [
+                {
+                    "generation": "AC Cobra (Mk IV)",
+                    "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-generation-3",
+                    "variants": [
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "5.0 V8 (370 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9.2:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Carburettor",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 2000 5.0 V8 (370 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 2000 AC 5.0 V8 (370 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.3 sec",
+                                "Acceleration 0 - 62 mph": "5.3 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "5 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "2.4 kg/Hp, 411.1 Hp/tonne",
+                                "Weight-to-torque ratio": "1.6 kg/Nm, 643.3 Nm/tonne",
+                                "Power": "370 Hp @ 5750 rpm.",
+                                "Power per litre": "74.9 Hp/l",
+                                "Torque": "579 Nm @ 4500 rpm.427.05 lb.-ft. @ 4500 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 2000 Cobra (Mk IV) 5.0 V8 (370 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 5.3  sec0-60 mph: 5 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 2000 5.0 V8 (370 Hp)?": "370  Hp, 579  Nm427.05 lb.-ft.",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 2000 5.0 V8 (370 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 2000 AC Cobra (Mk IV) 5.0 V8 (370 Hp)?": "900  kg1984.16 lbs.",
+                                "What is the gross weight, 2000 AC Cobra (Mk IV) 5.0 V8 (370 Hp)?": "1340  kg2954.19 lbs.",
+                                "How many gears, What type is the gearbox, 2000 AC Cobra (Mk IV) 5.0 V8 (370 Hp)?": "6, manual transmission",
+                                "0-60 mph": "5 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 5.3  sec, 0-60 mph: 5 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "5.3  sec, 0-60 mph: 5 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "900 kg1984.16 lbs.",
+                                "Max. weight": "1340 kg2954.19 lbs.",
+                                "Trunk (boot) space - maximum": "270 l9.53 cu. ft.",
+                                "Fuel tank capacity": "75 l19.81 US gal | 16.5 UK gal",
+                                "Length": "4200 mm165.35 in.",
+                                "Width": "1746 mm68.74 in.",
+                                "Height": "1200 mm47.24 in.",
+                                "Wheelbase": "2285 mm89.96 in.",
+                                "How much trunk (boot) space, 2000 AC Cobra Coupe - Cabriolet?": "270  l9.53 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "14.1 l/100 km16.68 US mpg20.03 UK mpg7.09 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "6 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/65 VR15"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "2000 year",
+                                "End of production": "2001 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "440 kg970.03 lbs.",
+                                "Front track": "1420 mm55.91 in.",
+                                "Rear (Back) track": "1485 mm58.46 in.",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 2000 AC Cobra Coupe - Cabriolet?": "4200  mm165.35 in.",
+                                "How wide is the vehicle, 2000 AC Cobra Coupe - Cabriolet?": "1746  mm68.74 in."
+                            },
+                            "variant_name": "5.0 V8 (370 Hp)2000 - 2001",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-5.0-v8-370hp-14"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "5.0 V8 (225 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9.2:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Carburettor",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 1999 5.0 V8 (225 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1999 AC 5.0 V8 (225 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.3 sec",
+                                "Acceleration 0 - 62 mph": "5.3 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "5 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "4.4 kg/Hp, 229.6 Hp/tonne",
+                                "Weight-to-torque ratio": "1.7 kg/Nm, 590.8 Nm/tonne",
+                                "Power": "225 Hp @ 5750 rpm.",
+                                "Power per litre": "45.5 Hp/l",
+                                "Torque": "579 Nm @ 4500 rpm.427.05 lb.-ft. @ 4500 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1999 Cobra (Mk IV) 5.0 V8 (225 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 5.3  sec0-60 mph: 5 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 1999 5.0 V8 (225 Hp)?": "225  Hp, 579  Nm427.05 lb.-ft.",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 1999 5.0 V8 (225 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1999 AC Cobra (Mk IV) 5.0 V8 (225 Hp)?": "980  kg2160.53 lbs.",
+                                "What is the gross weight, 1999 AC Cobra (Mk IV) 5.0 V8 (225 Hp)?": "1340  kg2954.19 lbs.",
+                                "How many gears, What type is the gearbox, 1999 AC Cobra (Mk IV) 5.0 V8 (225 Hp)?": "5, manual transmission",
+                                "0-60 mph": "5 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 5.3  sec, 0-60 mph: 5 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "5.3  sec, 0-60 mph: 5 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "980 kg2160.53 lbs.",
+                                "Max. weight": "1340 kg2954.19 lbs.",
+                                "Trunk (boot) space - maximum": "270 l9.53 cu. ft.",
+                                "Fuel tank capacity": "75 l19.81 US gal | 16.5 UK gal",
+                                "Length": "4200 mm165.35 in.",
+                                "Width": "1746 mm68.74 in.",
+                                "Height": "1200 mm47.24 in.",
+                                "Wheelbase": "2285 mm89.96 in.",
+                                "How much trunk (boot) space, 1999 AC Cobra Coupe - Cabriolet?": "270  l9.53 cu. ft."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "12.8 l/100 km18.38 US mpg22.07 UK mpg7.81 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/65 VR15"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "1999 year",
+                                "End of production": "2001 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "360 kg793.66 lbs.",
+                                "Front track": "1420 mm55.91 in.",
+                                "Rear (Back) track": "1485 mm58.46 in.",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1999 AC Cobra Coupe - Cabriolet?": "4200  mm165.35 in.",
+                                "How wide is the vehicle, 1999 AC Cobra Coupe - Cabriolet?": "1746  mm68.74 in."
+                            },
+                            "variant_name": "5.0 V8 (225 Hp)1999 - 2001",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-5.0-v8-225hp-13"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.9 V8 (370 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9.2:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Carburettor",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 1990 4.9 V8 (370 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1990 AC 4.9 V8 (370 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.2 sec",
+                                "Acceleration 0 - 62 mph": "5.2 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "4.9 sec",
+                                "Maximum speed": "215 km/h133.59 mph",
+                                "Weight-to-power ratio": "2.6 kg/Hp, 377.6 Hp/tonne",
+                                "Weight-to-torque ratio": "1.7 kg/Nm, 590.8 Nm/tonne",
+                                "Power": "370 Hp @ 5750 rpm.",
+                                "Power per litre": "74.9 Hp/l",
+                                "Torque": "579 Nm @ 4500 rpm.427.05 lb.-ft. @ 4500 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1990 Cobra (Mk IV) 4.9 V8 (370 Hp)?": "215 km/h | 133.59 mph0-100 km/h: 5.2  sec0-60 mph: 4.9 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 1990 4.9 V8 (370 Hp)?": "370  Hp, 579  Nm427.05 lb.-ft.",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 1990 4.9 V8 (370 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1990 AC Cobra (Mk IV) 4.9 V8 (370 Hp)?": "980  kg2160.53 lbs.",
+                                "What is the gross weight, 1990 AC Cobra (Mk IV) 4.9 V8 (370 Hp)?": "1340  kg2954.19 lbs.",
+                                "How many gears, What type is the gearbox, 1990 AC Cobra (Mk IV) 4.9 V8 (370 Hp)?": "5, manual transmission",
+                                "0-60 mph": "4.9 sec",
+                                "Maximum Speed": "215  km/h | 133.59 mph0-100  km/h: 5.2  sec, 0-60 mph: 4.9 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "5.2  sec, 0-60 mph: 4.9 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "980 kg2160.53 lbs.",
+                                "Max. weight": "1340 kg2954.19 lbs.",
+                                "Fuel tank capacity": "75 l19.81 US gal | 16.5 UK gal",
+                                "Length": "4115 mm162.01 in.",
+                                "Width": "1735 mm68.31 in.",
+                                "Height": "1245 mm49.02 in.",
+                                "Wheelbase": "2285 mm89.96 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "18 l/100 km13.07 US mpg15.69 UK mpg5.56 km/l",
+                                "Fuel consumption (economy) - extra urban": "12 l/100 km19.6 US mpg23.54 UK mpg8.33 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/65 VR15"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "1990 year",
+                                "End of production": "1997 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "360 kg793.66 lbs.",
+                                "Front track": "1420 mm55.91 in.",
+                                "Rear (Back) track": "1525 mm60.04 in.",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1990 AC Cobra Coupe - Cabriolet?": "4115  mm162.01 in.",
+                                "How wide is the vehicle, 1990 AC Cobra Coupe - Cabriolet?": "1735  mm68.31 in."
+                            },
+                            "variant_name": "4.9 V8 (370 Hp)1990 - 1997",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-4.9-v8-370hp-12"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.9 i V8 Lightweight (340 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 1992 4.9 i V8 Lightweight (340 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1992 AC 4.9 i V8 Lightweight (340 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5 sec",
+                                "Acceleration 0 - 62 mph": "5 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "4.8 sec",
+                                "Maximum speed": "225 km/h139.81 mph",
+                                "Weight-to-power ratio": "3.1 kg/Hp, 319.2 Hp/tonne",
+                                "Power": "340 Hp @ 6000 rpm.",
+                                "Power per litre": "68.8 Hp/l",
+                                "How fast is the car, 1992 Cobra (Mk IV) 4.9 i V8 Lightweight (340 Hp)?": "225 km/h | 139.81 mph0-100 km/h: 5  sec0-60 mph: 4.8 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 1992 4.9 i V8 Lightweight (340 Hp)?": "340  Hp",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 1992 4.9 i V8 Lightweight (340 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1992 AC Cobra (Mk IV) 4.9 i V8 Lightweight (340 Hp)?": "1065  kg2347.92 lbs.",
+                                "What is the gross weight, 1992 AC Cobra (Mk IV) 4.9 i V8 Lightweight (340 Hp)?": "1153  kg2541.93 lbs.",
+                                "How many gears, What type is the gearbox, 1992 AC Cobra (Mk IV) 4.9 i V8 Lightweight (340 Hp)?": "5, manual transmission",
+                                "0-60 mph": "4.8 sec",
+                                "Maximum Speed": "225  km/h | 139.81 mph0-100  km/h: 5  sec, 0-60 mph: 4.8 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "5  sec, 0-60 mph: 4.8 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1065 kg2347.92 lbs.",
+                                "Max. weight": "1153 kg2541.93 lbs.",
+                                "Fuel tank capacity": "70 l18.49 US gal | 15.4 UK gal",
+                                "Length": "4155 mm163.58 in.",
+                                "Width": "1745 mm68.7 in.",
+                                "Height": "1230 mm48.43 in.",
+                                "Wheelbase": "2285 mm89.96 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Disc"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/60 R16V; 255/60 R16V"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "1992 year",
+                                "End of production": "1997 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "88 kg194.01 lbs.",
+                                "Front track": "1410 mm55.51 in.",
+                                "Rear (Back) track": "1485 mm58.46 in.",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1992 AC Cobra Coupe - Cabriolet?": "4155  mm163.58 in.",
+                                "How wide is the vehicle, 1992 AC Cobra Coupe - Cabriolet?": "1745  mm68.7 in."
+                            },
+                            "variant_name": "4.9 i V8 Lightweight (340 Hp)1992 - 1997",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-4.9-i-v8-lightweight-340hp-10"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.9 i V8 Superblower (326 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Supercharger",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 1997 4.9 i V8 Superblower (326 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1997 AC 4.9 i V8 Superblower (326 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "4.2 sec",
+                                "Acceleration 0 - 62 mph": "4.2 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "4 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "3.6 kg/Hp, 281 Hp/tonne",
+                                "Weight-to-torque ratio": "2.2 kg/Nm, 450 Nm/tonne",
+                                "Power": "326 Hp @ 5700 rpm.",
+                                "Power per litre": "66 Hp/l",
+                                "Torque": "522 Nm @ 3750 rpm.385.01 lb.-ft. @ 3750 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1997 Cobra (Mk IV) 4.9 i V8 Superblower (326 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 4.2  sec0-60 mph: 4 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 1997 4.9 i V8 Superblower (326 Hp)?": "326  Hp, 522  Nm385.01 lb.-ft.",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 1997 4.9 i V8 Superblower (326 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1997 AC Cobra (Mk IV) 4.9 i V8 Superblower (326 Hp)?": "1160  kg2557.36 lbs.",
+                                "What is the gross weight, 1997 AC Cobra (Mk IV) 4.9 i V8 Superblower (326 Hp)?": "1360  kg2998.29 lbs.",
+                                "How many gears, What type is the gearbox, 1997 AC Cobra (Mk IV) 4.9 i V8 Superblower (326 Hp)?": "5, manual transmission",
+                                "0-60 mph": "4 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 4.2  sec, 0-60 mph: 4 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "4.2  sec, 0-60 mph: 4 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1160 kg2557.36 lbs.",
+                                "Max. weight": "1360 kg2998.29 lbs.",
+                                "Fuel tank capacity": "70 l18.49 US gal | 15.4 UK gal",
+                                "Length": "4200 mm165.35 in.",
+                                "Width": "1745 mm68.7 in.",
+                                "Height": "1200 mm47.24 in.",
+                                "Wheelbase": "2285 mm89.96 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "15.7 l/100 km14.98 US mpg17.99 UK mpg6.37 km/l",
+                                "Fuel consumption (economy) - extra urban": "10.9 l/100 km21.58 US mpg25.92 UK mpg9.17 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/50 VR16; 255/50 VR16"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "1997 year",
+                                "End of production": "1999 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "200 kg440.92 lbs.",
+                                "Front track": "1410 mm55.51 in.",
+                                "Rear (Back) track": "1485 mm58.46 in.",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1997 AC Cobra Coupe - Cabriolet?": "4200  mm165.35 in.",
+                                "How wide is the vehicle, 1997 AC Cobra Coupe - Cabriolet?": "1745  mm68.7 in."
+                            },
+                            "variant_name": "4.9 i V8 Superblower (326 Hp)1997 - 1999",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-4.9-i-v8-superblower-326hp-11"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.9 i V8 (250 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9.2:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 1990 4.9 i V8 (250 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1990 AC 4.9 i V8 (250 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.2 sec",
+                                "Acceleration 0 - 62 mph": "5.2 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "4.9 sec",
+                                "Maximum speed": "250 km/h155.34 mph",
+                                "Weight-to-power ratio": "3.9 kg/Hp, 255.1 Hp/tonne",
+                                "Weight-to-torque ratio": "2.4 kg/Nm, 415.3 Nm/tonne",
+                                "Power": "250 Hp @ 4200 rpm.",
+                                "Power per litre": "50.6 Hp/l",
+                                "Torque": "407 Nm @ 3200 rpm.300.19 lb.-ft. @ 3200 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1990 Cobra (Mk IV) 4.9 i V8 (250 Hp)?": "250 km/h | 155.34 mph0-100 km/h: 5.2  sec0-60 mph: 4.9 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 1990 4.9 i V8 (250 Hp)?": "250  Hp, 407  Nm300.19 lb.-ft.",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 1990 4.9 i V8 (250 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1990 AC Cobra (Mk IV) 4.9 i V8 (250 Hp)?": "980  kg2160.53 lbs.",
+                                "What is the gross weight, 1990 AC Cobra (Mk IV) 4.9 i V8 (250 Hp)?": "1340  kg2954.19 lbs.",
+                                "How many gears, What type is the gearbox, 1990 AC Cobra (Mk IV) 4.9 i V8 (250 Hp)?": "5, manual transmission",
+                                "0-60 mph": "4.9 sec",
+                                "Maximum Speed": "250  km/h | 155.34 mph0-100  km/h: 5.2  sec, 0-60 mph: 4.9 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "5.2  sec, 0-60 mph: 4.9 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "980 kg2160.53 lbs.",
+                                "Max. weight": "1340 kg2954.19 lbs.",
+                                "Fuel tank capacity": "70 l18.49 US gal | 15.4 UK gal",
+                                "Length": "4115 mm162.01 in.",
+                                "Width": "1735 mm68.31 in.",
+                                "Height": "1245 mm49.02 in.",
+                                "Wheelbase": "2285 mm89.96 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "18 l/100 km13.07 US mpg15.69 UK mpg5.56 km/l",
+                                "Fuel consumption (economy) - extra urban": "12 l/100 km19.6 US mpg23.54 UK mpg8.33 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/65 VR15"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "1990 year",
+                                "End of production": "1997 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "360 kg793.66 lbs.",
+                                "Front track": "1420 mm55.91 in.",
+                                "Rear (Back) track": "1520 mm59.84 in.",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1990 AC Cobra Coupe - Cabriolet?": "4115  mm162.01 in.",
+                                "How wide is the vehicle, 1990 AC Cobra Coupe - Cabriolet?": "1735  mm68.31 in."
+                            },
+                            "variant_name": "4.9 i V8 (250 Hp)1990 - 1997",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-4.9-i-v8-250hp-9"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "4.9 i V8 (228 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine displacement": "4942 cm3301.58 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Cylinder Bore": "101.6 mm4 in.",
+                                "Piston Stroke": "76.2 mm3 in.",
+                                "Compression ratio": "9.7:1",
+                                "Number of valves per cylinder": "2",
+                                "Fuel injection system": "Multi-port manifold injection",
+                                "Engine aspiration": "Naturally aspirated engine",
+                                "What is the engine size, AC Cobra Coupe - Cabriolet 1990 4.9 i V8 (228 Hp)?": "4.9 l4942  cm3301.58 cu. in.",
+                                "How many cylinders, 1990 AC 4.9 i V8 (228 Hp)?": "8, V-engine",
+                                "Engine Displacement": "4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "5.2 sec",
+                                "Acceleration 0 - 62 mph": "5.2 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "4.9 sec",
+                                "Maximum speed": "215 km/h133.59 mph",
+                                "Weight-to-power ratio": "5.1 kg/Hp, 197.4 Hp/tonne",
+                                "Weight-to-torque ratio": "2.8 kg/Nm, 352.4 Nm/tonne",
+                                "Power": "228 Hp @ 4000 rpm.",
+                                "Power per litre": "46.1 Hp/l",
+                                "Torque": "407 Nm @ 3200 rpm.300.19 lb.-ft. @ 3200 rpm.",
+                                "Power steering": "Hydraulic Steering",
+                                "How fast is the car, 1990 Cobra (Mk IV) 4.9 i V8 (228 Hp)?": "215 km/h | 133.59 mph0-100 km/h: 5.2  sec0-60 mph: 4.9 sec",
+                                "How much power, AC Cobra Coupe - Cabriolet 1990 4.9 i V8 (228 Hp)?": "228  Hp, 407  Nm300.19 lb.-ft.",
+                                "What is the drivetrain, AC Cobra (Mk IV) Coupe - Cabriolet 1990 4.9 i V8 (228 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 1990 AC Cobra (Mk IV) 4.9 i V8 (228 Hp)?": "1155  kg2546.34 lbs.",
+                                "What is the gross weight, 1990 AC Cobra (Mk IV) 4.9 i V8 (228 Hp)?": "1340  kg2954.19 lbs.",
+                                "How many gears, What type is the gearbox, 1990 AC Cobra (Mk IV) 4.9 i V8 (228 Hp)?": "5, manual transmission",
+                                "0-60 mph": "4.9 sec",
+                                "Maximum Speed": "215  km/h | 133.59 mph0-100  km/h: 5.2  sec, 0-60 mph: 4.9 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in.",
+                                "0-100 km/h": "5.2  sec, 0-60 mph: 4.9 secEngine displacement: 4.9 l | 4942  cm3| 301.58 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1155 kg2546.34 lbs.",
+                                "Max. weight": "1340 kg2954.19 lbs.",
+                                "Fuel tank capacity": "70 l18.49 US gal | 15.4 UK gal",
+                                "Length": "4155 mm163.58 in.",
+                                "Width": "1745 mm68.7 in.",
+                                "Height": "1230 mm48.43 in.",
+                                "Wheelbase": "2285 mm89.96 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel consumption (economy) - urban": "17 l/100 km13.84 US mpg16.62 UK mpg5.88 km/l",
+                                "Fuel consumption (economy) - extra urban": "10 l/100 km23.52 US mpg28.25 UK mpg10 km/l",
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "5 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {
+                                "Front suspension": "Coil spring",
+                                "Rear suspension": "Coil spring"
+                            },
+                            "brakes": {
+                                "Front brakes": "Ventilated discs",
+                                "Rear brakes": "Ventilated discs"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "225/60 R16"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra",
+                                "Generation": "Cobra (Mk IV)",
+                                "Start of production": "1990 year",
+                                "End of production": "1999 year",
+                                "Body type": "Coupe - Cabriolet",
+                                "Doors": "2",
+                                "Max load": "185 kg407.86 lbs.",
+                                "Front track": "1410 mm55.51 in.",
+                                "Rear (Back) track": "1485 mm58.46 in.",
+                                "What is the body type, AC Cobra (Mk IV)?": "Coupe - Cabriolet, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 1990 AC Cobra Coupe - Cabriolet?": "4155  mm163.58 in.",
+                                "How wide is the vehicle, 1990 AC Cobra Coupe - Cabriolet?": "1745  mm68.7 in."
+                            },
+                            "variant_name": "4.9 i V8 (228 Hp)1990 - 1999",
+                            "url": "https://www.auto-data.net/en/ac-cobra-mk-iv-4.9-i-v8-228hp-8"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "model": "Cobra GT Roadster\n2023 -",
+            "url": "https://www.auto-data.net/en/ac-cobra-gt-roadster-model-3232",
+            "generations": [
+                {
+                    "name": "AC Cobra GT Roadster",
+                    "url": "https://www.auto-data.net/en/ac-cobra-gt-roadster-generation-9375"
+                }
+            ],
+            "generations_details": [
+                {
+                    "generation": "AC Cobra GT Roadster",
+                    "url": "https://www.auto-data.net/en/ac-cobra-gt-roadster-generation-9375",
+                    "variants": [
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "5.0 Coyote V8 (663 Hp) Automatic",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine Model/Code": "Ford 5.0 Coyote",
+                                "Engine displacement": "5038 cm3307.44 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Engine aspiration": "Supercharger",
+                                "What is the engine size, AC Cobra GT Roadster Roadster 2023 5.0 Coyote V8 (663 Hp) Automatic?": "5.0 l5038  cm3307.44 cu. in.",
+                                "How many cylinders, 2023 AC 5.0 Coyote V8 (663 Hp) Automatic?": "8, V-engine",
+                                "Engine Displacement": "5.0 l | 5038  cm3| 307.44 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "3.4 sec",
+                                "Acceleration 0 - 62 mph": "3.4 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "3.2 sec",
+                                "Maximum speed": "278 km/h172.74 mph",
+                                "Weight-to-power ratio": "2 kg/Hp, 500.4 Hp/tonne",
+                                "Weight-to-torque ratio": "1.7 kg/Nm, 588.7 Nm/tonne",
+                                "Power": "663 Hp",
+                                "Power per litre": "131.6 Hp/l",
+                                "Torque": "780 Nm575.3 lb.-ft.",
+                                "Power steering": "Electric Steering",
+                                "How fast is the car, 2023 Cobra GT Roadster 5.0 Coyote V8 (663 Hp) Automatic?": "278 km/h | 172.74 mph0-100 km/h: 3.4  sec0-60 mph: 3.2 sec",
+                                "How much power, AC Cobra GT Roadster Roadster 2023 5.0 Coyote V8 (663 Hp) Automatic?": "663  Hp, 780  Nm575.3 lb.-ft.",
+                                "What is the drivetrain, AC Cobra GT Roadster Roadster 2023 5.0 Coyote V8 (663 Hp) Automatic?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 2023 AC Cobra GT Roadster 5.0 Coyote V8 (663 Hp) Automatic?": "1325  kg2921.12 lbs.",
+                                "How many gears, What type is the gearbox, 2023 AC Cobra GT Roadster 5.0 Coyote V8 (663 Hp) Automatic?": "10, automatic transmission",
+                                "0-60 mph": "3.2 sec",
+                                "Maximum Speed": "278  km/h | 172.74 mph0-100  km/h: 3.4  sec, 0-60 mph: 3.2 secEngine displacement: 5.0 l | 5038  cm3| 307.44 cu. in.",
+                                "0-100 km/h": "3.4  sec, 0-60 mph: 3.2 secEngine displacement: 5.0 l | 5038  cm3| 307.44 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1325 kg2921.12 lbs.",
+                                "Length": "4330 mm170.47 in.",
+                                "Width": "1960 mm77.17 in.",
+                                "Height": "1400 mm55.12 in.",
+                                "Wheelbase": "2570 mm101.18 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "10 gears, automatic transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {},
+                            "brakes": {
+                                "Front brakes": "Ventilated discs, 394 mm",
+                                "Rear brakes": "Ventilated discs, 378 mm"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "Front wheel tires: 275/35 R21Rear wheel tires: 325/30 R21",
+                                "Wheel rims size": "Front wheel rims: 9.5J x 21Rear wheel rims: 12J x 21"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2",
+                                "Steering type": "Steering rack and pinion"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra GT Roadster",
+                                "Generation": "Cobra GT Roadster",
+                                "Start of production": "April, 2023 year",
+                                "Body type": "Roadster",
+                                "Doors": "2",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Cobra GT Roadster?": "Roadster, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 2023 AC Cobra GT Roadster Roadster?": "4330  mm170.47 in.",
+                                "How wide is the vehicle, 2023 AC Cobra GT Roadster Roadster?": "1960  mm77.17 in."
+                            },
+                            "variant_name": "5.0 Coyote V8 (663 Hp) Automatic2023 -",
+                            "url": "https://www.auto-data.net/en/ac-cobra-gt-roadster-5.0-coyote-v8-663hp-automatic-48104"
+                        },
+                        {
+                            "engine_specs": {
+                                "Modification (Engine)": "5.0 Coyote V8 (663 Hp)",
+                                "Engine layout": "Front, Longitudinal",
+                                "Engine Model/Code": "Ford 5.0 Coyote",
+                                "Engine displacement": "5038 cm3307.44 cu. in.",
+                                "Number of cylinders": "8",
+                                "Engine configuration": "V-engine",
+                                "Engine aspiration": "Supercharger",
+                                "What is the engine size, AC Cobra GT Roadster Roadster 2023 5.0 Coyote V8 (663 Hp)?": "5.0 l5038  cm3307.44 cu. in.",
+                                "How many cylinders, 2023 AC 5.0 Coyote V8 (663 Hp)?": "8, V-engine",
+                                "Engine Displacement": "5.0 l | 5038  cm3| 307.44 cu. in."
+                            },
+                            "performance": {
+                                "Powertrain Architecture": "Internal Combustion engine",
+                                "Acceleration 0 - 100 km/h": "3.4 sec",
+                                "Acceleration 0 - 62 mph": "3.4 sec",
+                                "Acceleration 0 - 60 mph (Calculated by Auto-Data.net)": "3.2 sec",
+                                "Maximum speed": "278 km/h172.74 mph",
+                                "Weight-to-power ratio": "2 kg/Hp, 500.4 Hp/tonne",
+                                "Weight-to-torque ratio": "1.7 kg/Nm, 588.7 Nm/tonne",
+                                "Power": "663 Hp",
+                                "Power per litre": "131.6 Hp/l",
+                                "Torque": "780 Nm575.3 lb.-ft.",
+                                "Power steering": "Electric Steering",
+                                "How fast is the car, 2023 Cobra GT Roadster 5.0 Coyote V8 (663 Hp)?": "278 km/h | 172.74 mph0-100 km/h: 3.4  sec0-60 mph: 3.2 sec",
+                                "How much power, AC Cobra GT Roadster Roadster 2023 5.0 Coyote V8 (663 Hp)?": "663  Hp, 780  Nm575.3 lb.-ft.",
+                                "What is the drivetrain, AC Cobra GT Roadster Roadster 2023 5.0 Coyote V8 (663 Hp)?": "Rear wheel drive. Internal Combustion engine. The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "What is the curb weight, 2023 AC Cobra GT Roadster 5.0 Coyote V8 (663 Hp)?": "1325  kg2921.12 lbs.",
+                                "How many gears, What type is the gearbox, 2023 AC Cobra GT Roadster 5.0 Coyote V8 (663 Hp)?": "6, manual transmission",
+                                "0-60 mph": "3.2 sec",
+                                "Maximum Speed": "278  km/h | 172.74 mph0-100  km/h: 3.4  sec, 0-60 mph: 3.2 secEngine displacement: 5.0 l | 5038  cm3| 307.44 cu. in.",
+                                "0-100 km/h": "3.4  sec, 0-60 mph: 3.2 secEngine displacement: 5.0 l | 5038  cm3| 307.44 cu. in."
+                            },
+                            "dimensions": {
+                                "Kerb Weight": "1325 kg2921.12 lbs.",
+                                "Length": "4330 mm170.47 in.",
+                                "Width": "1960 mm77.17 in.",
+                                "Height": "1400 mm55.12 in.",
+                                "Wheelbase": "2570 mm101.18 in."
+                            },
+                            "fuel_consumption": {
+                                "Fuel Type": "Petrol (Gasoline)"
+                            },
+                            "transmission": {
+                                "Number of gears and type of gearbox": "6 gears, manual transmission"
+                            },
+                            "drivetrain": {
+                                "Drivetrain Architecture": "The Internal combustion engine (ICE) drives the rear wheels of the vehicle.",
+                                "Drive wheel": "Rear wheel drive"
+                            },
+                            "suspension": {},
+                            "brakes": {
+                                "Front brakes": "Ventilated discs, 394 mm",
+                                "Rear brakes": "Ventilated discs, 378 mm"
+                            },
+                            "wheels_tires": {
+                                "Tires size": "Front wheel tires: 275/35 R21Rear wheel tires: 325/30 R21",
+                                "Wheel rims size": "Front wheel rims: 9.5J x 21Rear wheel rims: 12J x 21"
+                            },
+                            "safety": {},
+                            "comfort_convenience": {},
+                            "exterior": {},
+                            "interior": {
+                                "Seats": "2",
+                                "Steering type": "Steering rack and pinion"
+                            },
+                            "other_specs": {
+                                "Brand": "AC",
+                                "Model": "Cobra GT Roadster",
+                                "Generation": "Cobra GT Roadster",
+                                "Start of production": "April, 2023 year",
+                                "Body type": "Roadster",
+                                "Doors": "2",
+                                "Assisting systems": "ABS (Anti-lock braking system)",
+                                "What is the body type, AC Cobra GT Roadster?": "Roadster, 2 Doors, 2 Seats",
+                                "How long is this vehicle, 2023 AC Cobra GT Roadster Roadster?": "4330  mm170.47 in.",
+                                "How wide is the vehicle, 2023 AC Cobra GT Roadster Roadster?": "1960  mm77.17 in."
+                            },
+                            "variant_name": "5.0 Coyote V8 (663 Hp)2023 -",
+                            "url": "https://www.auto-data.net/en/ac-cobra-gt-roadster-5.0-coyote-v8-663hp-48103"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
